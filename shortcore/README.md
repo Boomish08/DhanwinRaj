@@ -17,6 +17,10 @@ Shortcore starts with an empty report database. It does not include sample shops
 complaints or evidence. Reports and photos remain on the device unless the user
 chooses to share or back them up.
 
+## Download
+
+[Download Shortcore 1.0.0 for Android](https://github.com/Boomish08/DhanwinRaj/raw/refs/tags/v1.0.0/shortcore/dist/shortcore-1.0.0.apk?download=1)
+
 ## Development
 
 ```powershell
